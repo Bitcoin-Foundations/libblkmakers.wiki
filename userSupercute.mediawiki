@@ -1,0 +1,18 @@
+bitcoin  Public
+Bitcoin Core integration/staging tree
+cryptography
+p2p
+cryptocurrency
+c-plus-plus
+bitcoin
+ C++ MIT   31,522  61,767  613 (29 issues need help)  422 Updated 19 minutes ago
+bips  Public
+Bitcoin Improvement Proposals
+ Wikitext   4,150  6,260  7  81 Updated 2 days ago
+libblkmaker  Public
+MIT-licensed C implementation of getblocktemplate
+ C MIT   174  121  9  2 Updated 10 days ago
+libbase58  Public
+Forked from luke-jr/libbase58
+C library for Bitcoin's base58 encoding
+ C MIT   226  147  1  2 Updated on 27 Dec, 2021
